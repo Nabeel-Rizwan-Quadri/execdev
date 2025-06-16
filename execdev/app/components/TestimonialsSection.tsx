@@ -17,7 +17,7 @@ const testimonialData = [
     name: "Fahad Saleem",
     title: "CEO",
     company: "Navigrated",
-    quote: "Working with Yasan transformed our complex application into something our users genuinely enjoy using — 40% increase in user retention.",
+    quote: "Working with Yasan transformed our complex application into something our users genuinely enjoy using &quot; 40% increase in user retention.",
     avatar: "",
   },
   {
@@ -125,9 +125,9 @@ const TestimonialCard = ({ testimonial, index }: { testimonial: typeof testimoni
             WebkitLineClamp: 5,
             WebkitBoxOrient: 'vertical',
           }}
-        >
-          "{testimonial.quote}"
-        </Typography>
+                  >
+            &quot;{testimonial.quote}&quot;
+          </Typography>
         
         <Box>
           <Divider sx={{ 

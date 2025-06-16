@@ -27,7 +27,7 @@ const productKeyCards = [
     id: '02',
     title: 'Desirability',
     subtitle: 'The smile factor',
-    description: 'Useful isn\'t enough—people need to enjoy using your product. I create experiences with small moments of delight that turn everyday tasks into something people look forward to.',
+    description: 'Useful isn&apos;t enough—people need to enjoy using your product. I create experiences with small moments of delight that turn everyday tasks into something people look forward to.',
     color: '#2196f3', // Blue
     icon: <FavoriteIcon fontSize="medium" />
   },
@@ -43,7 +43,7 @@ const productKeyCards = [
     id: '04',
     title: 'Accessibility',
     subtitle: 'For everyone, always',
-    description: 'Excluding people isn\'t just wrong—it\'s bad business. I create products that work for people of all abilities, because universal design leads to better experiences for everyone.',
+    description: 'Excluding people isn&apos;t just wrong—it&apos;s bad business. I create products that work for people of all abilities, because universal design leads to better experiences for everyone.',
     color: '#f44336', // Red
     icon: <AccessibilityNewIcon fontSize="medium" />
   },
@@ -51,7 +51,7 @@ const productKeyCards = [
     id: '05',
     title: 'Security',
     subtitle: 'Protection by design',
-    description: 'Security isn\'t an afterthought—it\'s foundational. I design systems with multiple layers of protection to keep your users\' data safe without compromising experience.',
+    description: 'Security isn&apos;t an afterthought—it&apos;s foundational. I design systems with multiple layers of protection to keep your users&apos; data safe without compromising experience.',
     color: '#9c27b0', // Purple
     icon: <SecurityIcon fontSize="medium" />
   }
@@ -73,7 +73,7 @@ const ProductKeyCard = ({ card, index }: { card: typeof productKeyCards[0], inde
           iconControls.start({ rotate: 0, transition: { duration: 0.8, ease: "easeOut" } });
           
           // Staggered animation for content items
-          contentControls.start(i => ({
+          contentControls.start((i: number) => ({
             opacity: 1, 
             x: 0,
             filter: "blur(0px)",
@@ -88,7 +88,7 @@ const ProductKeyCard = ({ card, index }: { card: typeof productKeyCards[0], inde
           // Element is out of view - reset animations
           controls.start({ opacity: 0, y: 40 });
           iconControls.start({ rotate: 15 });
-          contentControls.start(i => ({
+          contentControls.start(() => ({
             opacity: 0, 
             x: -20, 
             filter: "blur(8px)"
@@ -312,7 +312,7 @@ const ProductKeysSection = () => {
               lineHeight: 1.7
             }}
           >
-            The difference between products that collect dust and those that become daily essentials isn't complexity—it's how well they solve real human needs.
+            The difference between products that collect dust and those that become daily essentials isn&apos;t complexity—it&apos;s how well they solve real human needs.
           </Typography>
         </Box>
 

@@ -4,11 +4,8 @@ import {
   Box, 
   Container, 
   Typography, 
-
   Grid, 
-  IconButton,
-  useMediaQuery,
-  useTheme
+  IconButton
 } from '@mui/material';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
 import TwitterIcon from '@mui/icons-material/Twitter';
@@ -26,9 +23,6 @@ const navigationItems = [
 ];
 
 const Footer = () => {
-  const theme = useTheme();
-
-
   return (
     <Box 
       component="footer" 
@@ -250,7 +244,6 @@ const Footer = () => {
         {/* Copyright */}
        
           <Typography 
-
             variant="body2" 
             sx={{ 
               color: 'rgba(255, 255, 255, 0.5)',

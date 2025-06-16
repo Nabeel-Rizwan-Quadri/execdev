@@ -174,7 +174,7 @@ const ContactSection = () => {
                   fontFamily: 'var(--font-roboto-serif)',
                 }}
               >
-                LET'S CONNECT
+                LET&apos;S CONNECT
               </Typography>
               <Box 
                 sx={{ 

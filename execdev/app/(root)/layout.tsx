@@ -1,6 +1,6 @@
 import React from 'react'
 
-export const Layout = ({children}: {children: React.ReactNode} ) => {
+export default function RootLayout({children}: {children: React.ReactNode}) {
   return (
     <div>
       <main>
@@ -9,5 +9,3 @@ export const Layout = ({children}: {children: React.ReactNode} ) => {
     </div>
   )
 }
-
-export default Layout;

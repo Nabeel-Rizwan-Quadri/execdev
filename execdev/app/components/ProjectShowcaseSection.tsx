@@ -6,7 +6,6 @@ import {
   Container, 
   Button,
   Chip,
-  Grid,
   Card
 } from '@mui/material';
 import { motion, useAnimation } from 'framer-motion';
@@ -15,9 +14,7 @@ import StorageIcon from '@mui/icons-material/Storage';
 import PlayArrowIcon from '@mui/icons-material/PlayArrow';
 import CodeIcon from '@mui/icons-material/Code';
 import SchoolIcon from '@mui/icons-material/School';
-import LanguageIcon from '@mui/icons-material/Language';
 import SentimentSatisfiedAltIcon from '@mui/icons-material/SentimentSatisfiedAlt';
-import SportsEsportsIcon from '@mui/icons-material/SportsEsports';
 import Image from 'next/image';
 import { ReactElement } from 'react';
 
@@ -121,6 +118,8 @@ const ProjectShowcase = ({ project, index }: { project: ProjectData; index: numb
   const projectColor = project.color || PURPLE_COLOR;
 
   useEffect(() => {
+    const currentRef = ref.current;
+    
     const observer = new IntersectionObserver(
       ([entry]) => {
         // Calculate how much of the element is visible
@@ -149,14 +148,12 @@ const ProjectShowcase = ({ project, index }: { project: ProjectData; index: numb
       { threshold: [0.2, 0.8], rootMargin: "-10%" }
     );
     
-    if (ref.current) {
-      observer.observe(ref.current);
+    if (currentRef) {
+      observer.observe(currentRef);
     }
 
     return () => {
-      if (ref.current) {
-        observer.unobserve(ref.current);
-      }
+      observer.disconnect();
     };
   }, [controls, imageControls, contentControls, isImageOnLeft]);
 
