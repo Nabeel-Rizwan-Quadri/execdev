@@ -248,7 +248,7 @@ const Intro = ({ scrollToProjects, scrollIconVisible }: IntroProps) => {
               Yasan Malik
             </Typography>
             <Typography variant='h6' sx={{ mb: 3, fontWeight: 'normal', fontSize: { xs: '1.6rem', md: '2rem' }, fontFamily: 'var(--font-roboto-serif)' }}>
-              Full-Stack Developer & UX Designer
+              Lead Software Engineer
             </Typography>
           </motion.div>
 
@@ -259,9 +259,7 @@ const Intro = ({ scrollToProjects, scrollIconVisible }: IntroProps) => {
             transition={{ duration: 0.6, delay: 0.8 }}
           >
             <Typography variant='body1' sx={{ mb: 3, lineHeight: 1.7, fontSize: '1.35rem', fontFamily: 'var(--font-roboto-serif)' }}>
-              I design and build clean, functional products that solve real problems.
-              From concept to launch - focused on usability, performance, and
-              results.
+              Highly skilled Lead Software & ML Engineer with over 6 years of experience building scalable SaaS platforms and managing end-to-end software development life cycles. Expert in AGILE environments, TDD, and CI/CD pipelines.
             </Typography>
           </motion.div>
 
@@ -337,7 +335,7 @@ const Intro = ({ scrollToProjects, scrollIconVisible }: IntroProps) => {
                   }
                 }}
                 component="a"
-                href="https://linkedin.com"
+                href="https://linkedin.com/in/yasan-malik-7ba1aa247/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn"

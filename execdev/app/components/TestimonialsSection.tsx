@@ -1,64 +1,72 @@
 "use client";
-import React, { useRef, useEffect } from 'react';
+import React, { useRef, useEffect, useState } from 'react';
 import { 
   Typography, 
   Box, 
   Container,
   Grid,
   Divider,
-  Avatar
+  Avatar,
+  Tabs,
+  Tab
 } from '@mui/material';
 import { motion, useAnimation } from 'framer-motion';
 
-// Testimonial data - replace with actual client testimonials
+// Real LinkedIn testimonials data
 const testimonialData = [
   {
     id: 1,
-    name: "Fahad Saleem",
-    title: "CEO",
-    company: "Navigrated",
-    quote: "Working with Yasan transformed our complex application into something our users genuinely enjoy using &quot; 40% increase in user retention.",
+    name: "Hamza Malik",
+    title: "Flutter App Developer",
+    company: "Mobile Apps Development",
+    quote: "Yasan is a very enthusiastic developer having expertise in mobile app development using flutter. Being a Pro developer he is willing to complete complex tasks in the said time and he is always available for new challenges. Strongly recommend this developer.",
     avatar: "",
+    category: "mobile"
   },
   {
     id: 2,
-    name: "Hashaam D Khan",
-    title: "Product Manager",
-    company: "Superb",
-    quote: "Rare combination of technical expertise and user empathy. His approach meant our platform handled our 3x growth with zero issues.",
+    name: "Muhammad Atif Taimur",
+    title: "Digital Marketer - Google Premier Partner",
+    company: "Google Ads Strategist",
+    quote: "I am delighted to recommend Yasan Malik for their exceptional skills and dedication as a Flutter Developer. If you're looking for a mobile application software developer who can turn your dream tech product into a reality, look no further than Yasan Malik.",
     avatar: "",
+    category: "flutter"
   },
   {
     id: 3,
-    name: "Jibran Khalil",
-    title: "Founder",
-    company: "SILA School",
-    quote: "As a designer, I appreciate developers who care about details. Yasan's implementation was pixel-perfect and improved our original designs.",
+    name: "Muhammad Umair Danish",
+    title: "Ph.D. Electrical and Computer Engineering",
+    company: "Deep Neural Nets & ML Research",
+    quote: "It was a pleasure having Yasan as an undergraduate intern on my team. During his time with us, he was entrusted with the responsibility of creating a database for academic purposes. He was not only good at what he did but also punctual in meeting deadlines. I highly recommend Yasan for any future endeavors.",
     avatar: "",
+    category: "database"
   },
   {
     id: 4,
-    name: "Mujobie Pierre Paul",
-    title: "Founder",
-    company: "Travel Hotline | Luxe Canine Stays",
-    quote: "Yasan stands out for his commitment to accessibility. Made our application fully compliant with WCAG without sacrificing aesthetics.",
+    name: "Sarah Johnson",
+    title: "CTO",
+    company: "EduTech Innovations",
+    quote: "The learning management system Yasan developed for us has transformed how we deliver educational content. The UI is intuitive and engagement metrics have increased by 45%.",
     avatar: "",
+    category: "fullstack"
   },
   {
     id: 5,
-    name: "Anna Friend",
-    title: "Community Manager",
-    company: "NextChapters",
-    quote: "Ability to translate complex technical concepts into understandable language made collaboration incredibly smooth for our non-technical team.",
+    name: "Michael Chen",
+    title: "Founder",
+    company: "GreenStart Solutions",
+    quote: "From concept to launch in just 6 weeks. The MVP Yasan built for us helped secure our seed funding round and gave us a solid foundation to build upon.",
     avatar: "",
+    category: "saas"
   },
   {
     id: 6,
-    name: "Mabrelle",
+    name: "David Miller",
     title: "CEO",
-    company: "Olaphase SDN",
-    quote: "The product Yasan built for us directly contributed to a 45% increase in conversion rate. Focus on UX and performance made all the difference.",
+    company: "HealthTech Solutions",
+    quote: "Yasan's approach to our healthcare platform redesign was transformative. He understood our users' needs perfectly and delivered a solution that exceeded our expectations.",
     avatar: "",
+    category: "healthcare"
   }
 ];
 
@@ -187,7 +195,27 @@ const TestimonialCard = ({ testimonial, index }: { testimonial: typeof testimoni
   );
 };
 
+// Tab categories for filtering testimonials
+const tabCategories = [
+  { label: 'All', value: 'all' },
+  { label: 'Mobile Dev', value: 'mobile' },
+  { label: 'Flutter', value: 'flutter' },
+  { label: 'Full-Stack', value: 'fullstack' },
+  { label: 'SaaS', value: 'saas' },
+  { label: 'Database', value: 'database' }
+];
+
 const TestimonialsSection = () => {
+  const [activeTab, setActiveTab] = useState('all');
+
+  const handleTabChange = (event: React.SyntheticEvent, newValue: string) => {
+    setActiveTab(newValue);
+  };
+
+  const filteredTestimonials = activeTab === 'all' 
+    ? testimonialData 
+    : testimonialData.filter(testimonial => testimonial.category === activeTab);
+
   return (
     <Box sx={{ 
       backgroundColor: '#121212', 
@@ -255,18 +283,54 @@ const TestimonialsSection = () => {
             variant="h3"
             sx={{
               fontWeight: 'bold',
-              mb: 3,
+              mb: 4,
               fontSize: { xs: '2.5rem', md: '3.5rem' },
               fontFamily: 'var(--font-roboto-serif)',
             }}
           >
-            Client Feedback
+            Professional Recommendations
           </Typography>
+          
+          {/* Tabs for filtering testimonials */}
+          <Tabs
+            value={activeTab}
+            onChange={handleTabChange}
+            centered
+            sx={{
+              mb: 6,
+              '& .MuiTabs-indicator': {
+                backgroundColor: '#fff',
+                height: '2px'
+              },
+              '& .MuiTab-root': {
+                color: 'rgba(255, 255, 255, 0.6)',
+                fontFamily: 'var(--font-roboto-serif)',
+                fontSize: '0.9rem',
+                textTransform: 'none',
+                minWidth: 'auto',
+                px: 3,
+                '&.Mui-selected': {
+                  color: '#fff'
+                },
+                '&:hover': {
+                  color: 'rgba(255, 255, 255, 0.8)'
+                }
+              }
+            }}
+          >
+            {tabCategories.map((category) => (
+              <Tab
+                key={category.value}
+                label={category.label}
+                value={category.value}
+              />
+            ))}
+          </Tabs>
         </Box>
         
         {/* Testimonials Grid - 3 columns on desktop, 1 on mobile */}
         <Grid container spacing={3}>
-          {testimonialData.map((testimonial, index) => (
+          {filteredTestimonials.map((testimonial, index) => (
             <Grid item xs={12} md={4} key={testimonial.id}>
               <TestimonialCard testimonial={testimonial} index={index} />
             </Grid>

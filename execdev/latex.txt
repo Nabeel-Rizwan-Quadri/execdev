@@ -1,0 +1,157 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{array}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{amsmath}
+\usepackage{booktabs}
+
+\hypersetup{
+    colorlinks=true,
+    urlcolor=blue,
+    linkcolor=black
+}
+
+\begin{document}
+
+\begin{center}
+    {\LARGE \textbf{YASAN MALIK}}\\[6pt]
+    (+49) 15563739826 \quad ? Willy Brandt Stra?e 5, 03042 Cottbus, Germany\\
+    \href{mailto:yasanmalikofficial@gmail.com}{yasanmalikofficial@gmail.com} $\diamond$ \href{https://execdev.vercel.app}{execdev.vercel.app} $\diamond$ \href{https://linkedin.com/in/yasan-malik-7ba1aa247/}{linkedin.com/in/yasan-malik-7ba1aa247/}
+\end{center}
+
+\vspace{12pt}
+
+\section*{ABOUT ME}
+
+Highly skilled Lead Software Engineer with over 6 years of experience building scalable SaaS platforms and managing end-to-end software development life cycles. Adept at leading cross-functional teams in AGILE environments, with expertise in Test-Driven Development (TDD) and Continuous Integration/Continuous Deployment (CI/CD) pipelines to deliver maintainable, high-quality solutions. Proficient in both back-end and front-end development, specializing in TypeScript, Flutter, Python, and Supabase. Demonstrated success in delivering complex real-time tracking, dynamic database management solutions, and user-centric designs, with a strong focus on optimising profitability and enhancing seamless user experiences.
+
+\vspace{12pt}
+
+\section*{WORK EXPERIENCE}
+
+\subsection*{Lead Software Engineer}
+
+\textbf{01 / 09 / 2024 -- CURRENT} \\
+SCHEDDIO - MIAMI, UNITED STATES
+
+\begin{itemize}[leftmargin=*]
+    \item SaaS Development: Architected and implemented scalable, multi-tenant SaaS platforms using micro-services to support dynamic user management and real-time data handling across various sectors.
+    \item SCRUM \& AGILE Leadership: Led sprint planning, daily stand-ups, and retrospectives for cross-functional teams, enabling timely feature releases and adaptive planning.
+    \item TDD Implementation: Enforced Test-Driven Development across back-end and front-end codebases, reducing defect rates by 25\% and improving code maintainability.
+    \item API Integration: Developed and maintained RESTful APIs and webhooks to support integrations with Google Calendar, Google Maps, and Google Analytics, enabling seamless live tracking for real estate management.
+    \item CI/CD Pipeline Management: Automated deployment workflows, including unit testing, integration testing, and widget testing using GitHub Actions, reducing release cycle times by 20\%.
+    \item Security Protocols: Implemented advanced security features like JWT, OAuth 2.0, and CSRF tokens for data protection and secure authentication across the platform.
+\end{itemize}
+
+\vspace{6pt}
+
+\subsection*{Lead Software Engineer}
+
+\textbf{01 / 12 / 2023 -- 01 / 09 / 2024} \\
+FAST PROMO MEDIA - MIAMI, UNITED STATES
+
+\begin{itemize}[leftmargin=*]
+    \item Developed and deployed a SaaS-based solution for managing sales, orders, and inquiries with real-time data tracking using PostgreSQL and Supabase.
+    \item Created Google Calendar and Google Maps integrations for a real-time real estate management tool, improving operational efficiency by 25\%.
+    \item Architected and maintained a secure, scalable TypeScript-based back-end, leveraging serverless architecture to handle peak traffic loads seamlessly.
+    \item System Implementation \& Automation increased the record yearly profit-margin of the company up-to 30\%.
+\end{itemize}
+
+\vspace{6pt}
+
+\subsection*{Software Engineer}
+
+\textbf{01 / 01 / 2023 -- 01 / 12 / 2023} \\
+THE LIGHT HOUSE TECHNOLOGY - ISLAMABAD, PAKISTAN
+
+\begin{itemize}[leftmargin=*]
+    \item App Testing \& Bug Fixing: Led comprehensive unit, UI, behavioral, and stress testing efforts, ensuring application stability across 10+ device configurations. Resolved critical issues such as disappearing icons during asset delivery, improving the user experience and reducing crashes by 15\%.
+    \item Video Live Streaming \& Beauty-Kit Integration: Architected and developed a live video streaming platform using Agora SDK, with real-time facial enhancement via FaceUnity's Beauty-Kit, optimizing performance by 20\% across Android devices through native plugin development.
+    \item Application Size Optimization: Implemented code refactoring, binary size optimization (R8), and image compression techniques, reducing the application's size by 40\% without compromising quality.
+    \item Play Asset Delivery Integration: Engineered a custom asset management system using Google Play Asset Delivery, reducing initial app load times by 30\% and ensuring seamless media delivery for both install-time and on-demand assets.
+\end{itemize}
+
+\vspace{6pt}
+
+\subsection*{Software Engineer}
+
+\textbf{01 / 06 / 2019 -- 01 / 02 / 2022} \\
+ATOZ ADVERT - GUJRAT, PAKISTAN
+
+\begin{itemize}[leftmargin=*]
+    \item Led the development of over 10+ large-scale applications with advanced features, including real-time data synchronization, animations, and REST/GraphQL API integrations.
+    \item Streamlined team workflows by creating a modular architecture with clean separation of concerns (MVVM, BLoC, Provider, and Riverpod).
+    \item Integrated third-party APIs and SDKs, including Firebase (Firestore, Authentication, Cloud Functions) and payment gateways like Stripe and Razorpay, for e-commerce applications.
+    \item Managed state efficiently in complex applications using Riverpod, Redux, and Provider, reducing app crashes and optimizing app performance.
+    \item Optimized for performance and size, which garnered over 13,000 downloads in less than 6 months and maintained a 4.8-star rating.
+\end{itemize}
+
+\vspace{6pt}
+
+\subsection*{Research Assistant in University}
+
+\textbf{01 / 07 / 2019 -- 01 / 02 / 2022} \\
+UNIVERSITY OF LAHORE - GUJRAT, PAKISTAN
+
+\begin{itemize}[leftmargin=*]
+    \item Application provided solution \& Knowledge Hub for management of up to 2000 courses being offered in several departments.
+\end{itemize}
+
+\vspace{12pt}
+
+\section*{EDUCATION AND TRAINING}
+
+\textbf{M.S. ARTIFICIAL INTELLIGENCE} \\
+01 / 04 / 2025 -- CURRENT \\
+Brandenburgische Technische Universit?t Cottbus-Senftenberg \\
+Gujrat, Pakistan \\
+EQF level 7
+
+\vspace{6pt}
+
+\textbf{B.S. COMPUTER SCIENCE} \\
+01 / 07 / 2018 -- 01 / 07 / 2022 \\
+University of Lahore \\
+Gujrat, Pakistan \\
+EQF level 6
+
+\vspace{6pt}
+
+\textbf{I.C.S. COMPUTER SCIENCE} \\
+01 / 07 / 2016 -- 01 / 07 / 2018 \\
+Zamindar College \\
+Gujrat, Pakistan \\
+EQF level 4
+
+\vspace{12pt}
+
+\section*{LANGUAGE SKILLS}
+
+Mother tongue(s): URDU
+
+\vspace{6pt}
+
+Other language(s):
+
+\vspace{6pt}
+
+\begin{tabular}{>{\centering\arraybackslash}m{2.5cm} 
+                >{\centering\arraybackslash}m{1.5cm} 
+                >{\centering\arraybackslash}m{1.5cm} 
+                >{\centering\arraybackslash}m{2.5cm} 
+                >{\centering\arraybackslash}m{2.5cm} 
+                >{\centering\arraybackslash}m{1.5cm}}
+\toprule
+ & \multicolumn{2}{c}{UNDERSTANDING} & \multicolumn{2}{c}{SPEAKING} & WRITING \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+ & Listening & Reading & Spoken production & Spoken interaction &  \\
+\midrule
+ENGLISH & C1 & C1 & C1 & C2 & C1 \\
+GERMAN & A2 & A2 & A2 & A2 & A2 \\
+\bottomrule
+\end{tabular}
+
+\end{document}

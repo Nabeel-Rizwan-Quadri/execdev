@@ -104,7 +104,7 @@ const Footer = () => {
                 }}
                 aria-label="LinkedIn"
                 component="a"
-                href="https://linkedin.com"
+                href="https://linkedin.com/in/yasan-malik-7ba1aa247/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -119,7 +119,7 @@ const Footer = () => {
                 }}
                 aria-label="Twitter"
                 component="a"
-                href="https://twitter.com"
+                href="https://twitter.com/yasanmalik"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -134,7 +134,7 @@ const Footer = () => {
                 }}
                 aria-label="GitHub"
                 component="a"
-                href="https://github.com"
+                href="https://github.com/yasanmalik"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -208,7 +208,7 @@ const Footer = () => {
               </Typography>
               <Typography 
                 component="a"
-                href="mailto:hello@yasanmalikofficial@gmail.com" 
+                href="mailto:yasanmalikofficial@gmail.com" 
                 sx={{ 
                   color: 'rgba(255, 255, 255, 0.7)',
                   display: 'block',
@@ -220,11 +220,11 @@ const Footer = () => {
                   }
                 }}
               >
-              Yasanmalikofficial@gmail.com
+              yasanmalikofficial@gmail.com
               </Typography>
               <Typography 
                 component="a"
-                href="tel:+12345678901" 
+                href="tel:+4915563739826" 
                 sx={{ 
                   color: 'rgba(255, 255, 255, 0.7)',
                   display: 'block',
@@ -235,7 +235,7 @@ const Footer = () => {
                   }
                 }}
               >
-                +1 (234) 567-8901
+                (+49) 15563739826
               </Typography>
             </Box>
           </Grid>

@@ -10,32 +10,37 @@ import {
 } from '@mui/material';
 import { motion, useAnimation } from 'framer-motion';
 
-// Skills data 
+// Comprehensive skills data based on professional experience
 const skillsData = [
   {
     id: 1,
-    title: "Frontend",
-    skills: ["React", "Next.js", "Vue", "TypeScript", "HTML/CSS", "JavaScript"]
+    title: "Frontend Development",
+    skills: ["TypeScript", "React", "Next.js", "Flutter", "HTML/CSS", "JavaScript", "Bootstrap", "FlutterFlow"]
   },
   {
     id: 2,
-    title: "Backend",
-    skills: ["Node.js", "MongoDB", "SQL", "Firebase", "Python", "API Integration"]
+    title: "Backend & Database",
+    skills: ["Python", "Node.js", "PostgreSQL", "Supabase", "Firebase", "MongoDB", "MS SQL", "RESTful APIs"]
   },
   {
     id: 3,
-    title: "No-Code Tools",
-    skills: ["Webflow", "Framer", "Wix", "Wordpress", "Shopify"]
+    title: "Mobile Development",
+    skills: ["Flutter", "Dart", "Kotlin", "React Native", "Android Development", "iOS Development", "Hybrid Apps"]
   },
   {
     id: 4,
-    title: "Design",
-    skills: ["Figma", "UI/UX", "Design Systems", "Responsive Design", "Prototyping"]
+    title: "AI & Machine Learning",
+    skills: ["TensorFlow", "TensorFlow Lite", "OpenVino", "Keras", "OpenCV", "Machine Learning", "Computer Vision", "Firebase ML Vision"]
   },
   {
     id: 5,
-    title: "Workflow",
-    skills: ["Git", "Jira", "Notion", "ClickUp", "Slack", "AWS"]
+    title: "Cloud & DevOps",
+    skills: ["Amazon AWS", "Google Cloud", "CI/CD Pipelines", "GitHub Actions", "Docker", "Serverless Architecture", "Version Control"]
+  },
+  {
+    id: 6,
+    title: "Development Practices",
+    skills: ["Test-Driven Development (TDD)", "AGILE/SCRUM", "Microservices", "OAuth 2.0", "JWT", "Unit Testing", "Integration Testing"]
   }
 ];
 
@@ -203,14 +208,14 @@ const SkillsSection = () => {
               fontFamily: 'var(--font-roboto-serif)',
             }}
           >
-            Technical Expertise
+Technical Expertise & Skills
           </Typography>
         </Box>
         
-        {/* Skills Grid - 2 columns on desktop, 1 on mobile */}
+        {/* Skills Grid - 3 columns on desktop, 1 on mobile for 6 items */}
         <Grid container spacing={4}>
           {skillsData.map((skillCategory, index) => (
-            <Grid item xs={12} md={6} key={skillCategory.id}>
+            <Grid item xs={12} md={6} lg={4} key={skillCategory.id}>
               <SkillCard skillCategory={skillCategory} index={index} />
             </Grid>
           ))}
