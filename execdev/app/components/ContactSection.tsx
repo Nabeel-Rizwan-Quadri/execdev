@@ -76,7 +76,7 @@ const ContactSection = () => {
   const [copySuccess, setCopySuccess] = useState(false);
   const emailRef = useRef(null);
   const EMAIL_ADDRESS = "yasanmalikofficial@gmail.com";
-  const PHONE_NUMBER = "(+49) 15563739826";
+
   
   useEffect(() => {
     (async function () {
