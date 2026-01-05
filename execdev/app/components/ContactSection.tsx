@@ -144,7 +144,7 @@ const ContactSection = () => {
         }}
       />
       
-      <Container id="contact" maxWidth={false} sx={{ maxWidth: '1600px', mx: 'auto', position: 'relative', zIndex: 1 }}>
+      <Container id="contact" maxWidth={false} sx={{ maxWidth: '1600px', mx: 'auto', position: 'relative', zIndex: 1, px: { xs: 3, sm: 4, md: 2 } }}>
         <Paper 
           elevation={0}
           sx={{
@@ -192,7 +192,7 @@ const ContactSection = () => {
                   fontWeight: 'bold',
                   mb: 3,
                   color: 'white',
-                  fontSize: { xs: '2rem', md: '2.5rem' },
+                  fontSize: { xs: '1.6rem', md: '2.5rem' },
                   fontFamily: 'var(--font-roboto-serif)',
                 }}
               >

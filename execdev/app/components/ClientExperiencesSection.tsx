@@ -214,7 +214,7 @@ const ClientExperiencesSection = () => {
         }}
       />
       
-      <Container maxWidth={false} sx={{ maxWidth: '1600px', mx: 'auto', position: 'relative', zIndex: 1 }}>
+      <Container maxWidth={false} sx={{ maxWidth: '1600px', mx: 'auto', position: 'relative', zIndex: 1, px: { xs: 3, sm: 4, md: 2 } }}>
         <Box sx={{ mb: 8, textAlign: 'center' }}>
           <Typography
             variant="overline"
@@ -242,7 +242,7 @@ const ClientExperiencesSection = () => {
             sx={{
               fontWeight: 'bold',
               mb: 3,
-              fontSize: { xs: '2.5rem', md: '3.5rem' }
+              fontSize: { xs: '2rem', md: '3.5rem' }
             }}
           >
             What clients say

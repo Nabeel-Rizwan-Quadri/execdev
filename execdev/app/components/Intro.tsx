@@ -181,13 +181,15 @@ const Intro = ({ scrollToProjects, scrollIconVisible }: IntroProps) => {
       <Container
         maxWidth={false}
         sx={{
-          height: '90vh',
+          minHeight: { xs: 'auto', md: '90vh' },
+          height: { xs: 'auto', md: '90vh' },
           display: 'flex',
           alignItems: 'flex-start',
           justifyContent: 'space-between',
           flexWrap: 'wrap',
           py: { xs: 4, md: 6 },
-          px: { xs: 1, md: 2 },
+          pb: { xs: 12, md: 6 },
+          px: { xs: 3, sm: 4, md: 2 },
           maxWidth: '1600px',
           mx: 'auto',
           position: 'relative',
@@ -244,10 +246,10 @@ const Intro = ({ scrollToProjects, scrollIconVisible }: IntroProps) => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.5 }}
           >
-            <Typography variant='h1' sx={{ fontWeight: 'bold', mb: 2, fontSize: { xs: '3.2rem', md: '5.2rem' }, fontFamily: 'var(--font-roboto-serif)' }}>
+            <Typography variant='h1' sx={{ fontWeight: 'bold', mb: 2, fontSize: { xs: '2.4rem', md: '5.2rem' }, fontFamily: 'var(--font-roboto-serif)' }}>
               Yasan Malik
             </Typography>
-            <Typography variant='h6' sx={{ mb: 3, fontWeight: 'normal', fontSize: { xs: '1.6rem', md: '2rem' }, fontFamily: 'var(--font-roboto-serif)' }}>
+            <Typography variant='h6' sx={{ mb: 3, fontWeight: 'normal', fontSize: { xs: '1.2rem', md: '2rem' }, fontFamily: 'var(--font-roboto-serif)' }}>
               Lead Software Engineer
             </Typography>
           </motion.div>
@@ -258,7 +260,7 @@ const Intro = ({ scrollToProjects, scrollIconVisible }: IntroProps) => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.8 }}
           >
-            <Typography variant='body1' sx={{ mb: 3, lineHeight: 1.7, fontSize: '1.35rem', fontFamily: 'var(--font-roboto-serif)' }}>
+            <Typography variant='body1' sx={{ mb: 3, lineHeight: 1.7, fontSize: { xs: '1rem', md: '1.35rem' }, fontFamily: 'var(--font-roboto-serif)' }}>
               Highly skilled Lead Software & ML Engineer with over 6 years of experience building scalable SaaS platforms and managing end-to-end software development life cycles. Expert in AGILE environments, TDD, and CI/CD pipelines.
             </Typography>
           </motion.div>
@@ -475,7 +477,8 @@ const Intro = ({ scrollToProjects, scrollIconVisible }: IntroProps) => {
         </Box>
         
         {/* Scroll Down Indicator - 10% height */}
-        <motion.div
+        <Box
+          component={motion.div}
           initial={{ opacity: 0, y: 20 }}
           animate={{ 
             opacity: scrollIconVisible ? 1 : 0,
@@ -485,14 +488,14 @@ const Intro = ({ scrollToProjects, scrollIconVisible }: IntroProps) => {
             opacity: { duration: 0.5, delay: 2.0 },
             y: { duration: 0.5, delay: 2.0 }
           }}
-          style={{
+          sx={{
+            display: { xs: 'none', md: 'flex' },
             position: 'absolute',
             bottom: 0,
             left: 0,
             right: 0,
             textAlign: 'center',
             height: '10vh',
-            display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
             width: '100%',
@@ -557,34 +560,40 @@ const Intro = ({ scrollToProjects, scrollIconVisible }: IntroProps) => {
             </Typography>
 
             {/* AI-inspired data elements */}
-            {Array.from({ length: 8 }).map((_, i) => (
-              <motion.div
-                key={i}
-                initial={{ opacity: 0, scale: 0 }}
-                animate={{ 
-                  opacity: [0, 0.7, 0],
-                  scale: [0.5, 1, 0.5],
-                  x: Math.sin(i * 45 * Math.PI / 180) * 60,
-                  y: Math.cos(i * 45 * Math.PI / 180) * 60 - 20
-                }}
-                transition={{
-                  repeat: Infinity,
-                  duration: 3,
-                  delay: i * 0.5,
-                  repeatType: 'loop'
-                }}
-                style={{
-                  position: 'absolute',
-                  color: 'rgba(255, 255, 255, 0.6)',
-                  fontSize: `${10 + Math.random() * 4}px`,
-                  fontFamily: 'monospace'
-                }}
-              >
-                {Math.random() > 0.5 ? Math.floor(Math.random() * 10) : ['<', '>', '/', '{', '}', '[', ']'][Math.floor(Math.random() * 7)]}
-              </motion.div>
-            ))}
+            {Array.from({ length: 8 }).map((_, i) => {
+              // Use deterministic values based on index instead of Math.random()
+              const symbols = ['0', '1', '<', '>', '/', '{', '}', '['];
+              const fontSizes = [10, 12, 11, 13, 10, 12, 14, 11];
+              
+              return (
+                <motion.div
+                  key={i}
+                  initial={{ opacity: 0, scale: 0 }}
+                  animate={{ 
+                    opacity: [0, 0.7, 0],
+                    scale: [0.5, 1, 0.5],
+                    x: Math.sin(i * 45 * Math.PI / 180) * 60,
+                    y: Math.cos(i * 45 * Math.PI / 180) * 60 - 20
+                  }}
+                  transition={{
+                    repeat: Infinity,
+                    duration: 3,
+                    delay: i * 0.5,
+                    repeatType: 'loop'
+                  }}
+                  style={{
+                    position: 'absolute',
+                    color: 'rgba(255, 255, 255, 0.6)',
+                    fontSize: `${fontSizes[i]}px`,
+                    fontFamily: 'monospace'
+                  }}
+                >
+                  {symbols[i]}
+                </motion.div>
+              );
+            })}
           </Box>
-        </motion.div>
+        </Box>
       </Container>
     </>
   );

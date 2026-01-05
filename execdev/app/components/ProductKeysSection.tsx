@@ -195,7 +195,7 @@ const ProductKeyCard = ({ card, index }: { card: typeof productKeyCards[0], inde
                   sx={{ 
                     fontWeight: 'bold', 
                   
-                    fontSize: { xs: '1.8rem', md: '2.2rem' }
+                    fontSize: { xs: '1.4rem', md: '2.2rem' }
                   }}
                 >
                   {card.title}
@@ -297,7 +297,7 @@ const ProductKeysSection = () => {
             sx={{
               fontWeight: 'bold',
               mb: 3,
-              fontSize: { xs: '2rem', md: '2.8rem' }
+              fontSize: { xs: '1.6rem', md: '2.8rem' }
             }}
           >
             Four keys to products people actually use

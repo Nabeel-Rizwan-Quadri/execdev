@@ -302,7 +302,7 @@ const ProjectShowcase = ({ project, index }: { project: ProjectData; index: numb
               sx={{
                 fontWeight: 'bold',
                 mb: 1,
-                fontSize: { xs: '1.8rem', md: '2.5rem' }
+                fontSize: { xs: '1.4rem', md: '2.5rem' }
               }}
             >
               {project.title}
@@ -573,7 +573,7 @@ const ProjectShowcaseSection = () => {
         }}
       />
       
-      <Container maxWidth={false} sx={{ maxWidth: '1600px', mx: 'auto', position: 'relative', zIndex: 1 }}>
+      <Container maxWidth={false} sx={{ maxWidth: '1600px', mx: 'auto', position: 'relative', zIndex: 1, px: { xs: 3, sm: 4, md: 2 } }}>
         {/* Header that fades out on scroll */}
         <motion.div animate={headerControls} initial={{ opacity: 1 }}>
           <Box sx={{ textAlign: 'center', mb: 8, pt: 4 }}>
@@ -594,7 +594,7 @@ const ProjectShowcaseSection = () => {
               sx={{
                 fontWeight: 'bold',
                 mb: 3,
-                fontSize: { xs: '2rem', md: '2.8rem' }
+                fontSize: { xs: '1.6rem', md: '2.8rem' }
               }}
             >
               Featured Projects

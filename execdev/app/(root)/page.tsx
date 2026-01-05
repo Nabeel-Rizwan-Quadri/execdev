@@ -20,6 +20,23 @@ import Header from '../components/Header';
 
 // Create a theme with Roboto Serif as the default font
 const theme = createTheme({
+  palette: {
+    mode: 'dark',
+    text: {
+      primary: '#fff',
+      secondary: 'rgba(255, 255, 255, 0.7)',
+    },
+  },
+  components: {
+    MuiAppBar: {
+      styleOverrides: {
+        root: {
+          backgroundColor: 'transparent',
+          backgroundImage: 'none',
+        },
+      },
+    },
+  },
   typography: {
     fontFamily: 'var(--font-roboto-serif)',
     h1: {

@@ -159,7 +159,7 @@ const FAQSection = () => {
         }}
       />
       
-      <Container id="faq" maxWidth={false} sx={{ maxWidth: '1600px', mx: 'auto', position: 'relative', zIndex: 1 }}>
+      <Container id="faq" maxWidth={false} sx={{ maxWidth: '1600px', mx: 'auto', position: 'relative', zIndex: 1, px: { xs: 3, sm: 4, md: 2 } }}>
         <Box sx={{ mb: 8, textAlign: 'center' }}>
           <Typography
             variant="overline"
@@ -188,7 +188,7 @@ const FAQSection = () => {
             sx={{
               fontWeight: 'bold',
               mb: 2,
-              fontSize: { xs: '2.5rem', md: '3.5rem' },
+              fontSize: { xs: '2rem', md: '3.5rem' },
               fontFamily: 'var(--font-roboto-serif)',
             }}
           >

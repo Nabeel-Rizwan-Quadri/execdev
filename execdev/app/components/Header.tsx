@@ -94,12 +94,11 @@ const Header = ({ scrollToProjects }: { scrollToProjects: () => void }) => {
     >
       <Toolbar sx={{ 
         justifyContent: 'space-between', 
-        px: { xs: 1, md: 2 },
+        px: { xs: 3, sm: 4, md: 2 },
         maxWidth: '1600px',
         width: '100%',
         mx: 'auto',
-        minHeight: '10vh',
-        padding: 0
+        minHeight: '10vh'
       }}>
         {/* Left: Logo & Chip */}
         <Box sx={{ display: 'flex', alignItems: 'center' }}>

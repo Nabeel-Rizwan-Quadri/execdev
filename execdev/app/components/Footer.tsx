@@ -72,7 +72,7 @@ const Footer = () => {
         mx: 'auto', 
         position: 'relative', 
         zIndex: 1,
-        px: { xs: 1, md: 2 }
+        px: { xs: 3, sm: 4, md: 2 }
       }}>
         <Grid container spacing={4}>
           {/* Logo and tagline */}

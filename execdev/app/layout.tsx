@@ -21,7 +21,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={robotoSerif.variable}>
-      <body>
+      <body suppressHydrationWarning>
         {children}
         <Footer />
       </body>
